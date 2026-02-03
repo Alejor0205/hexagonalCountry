@@ -1,0 +1,5 @@
+﻿CREATE TABLE countries (
+  id VARCHAR(36) PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  code VARCHAR(3) NOT NULL UNIQUE
+);
